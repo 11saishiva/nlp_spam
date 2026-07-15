@@ -1,4 +1,4 @@
-# NLP Spam Detection
+# SecureText: Text Based Spam Detection
 
 A production-oriented Natural Language Processing (NLP) project for binary spam and scam detection using **DistilBERT**. The model is fine-tuned on a large, heterogeneous dataset composed of phishing emails, SMS spam, financial scam messages, and adversarial scam examples to classify text as either **SAFE** or **SCAM**.
 
