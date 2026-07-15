@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Virtual Environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Training Checkpoints
+outputs/checkpoints/
+
+# Logs
+*.log
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# HuggingFace Cache
+.huggingface/
+
+# Environment
+.env
+.env.*
+
+# Large datasets (optional)
+data/raw/
+# Raw datasets
+data/raw/
+
+# Processed datasets
+data/final/
+
+# Trained model
+models/best_model/
+
+# Training checkpoints
+outputs/checkpoints/

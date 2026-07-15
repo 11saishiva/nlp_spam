@@ -1,0 +1,65 @@
+project:
+  name: nlp_spam
+  seed: 42
+
+paths:
+
+  raw_data: data/raw
+
+  interim_data: data/interim
+
+  processed_data: data/processed
+
+  final_data: data/final
+
+  models: models
+
+  outputs: outputs
+
+model:
+
+  architecture: distilbert-base-uncased
+
+  max_length: 128
+
+training:
+
+  train_split: 0.70
+
+  validation_split: 0.15
+
+  test_split: 0.15
+
+  batch_size: 16
+
+  learning_rate: 2e-5
+
+  epochs: 5
+
+  weight_decay: 0.01
+
+  warmup_ratio: 0.1
+
+  early_stopping_patience: 2
+
+preprocessing:
+
+  lowercase: false
+
+  normalize_unicode: true
+
+  normalize_whitespace: true
+
+  replace_urls: true
+
+  replace_emails: true
+
+  replace_phone_numbers: true
+
+  remove_duplicates: true
+
+  remove_empty: true
+
+logging:
+
+  level: INFO
